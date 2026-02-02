@@ -1,24 +1,13 @@
-# FlickAI ⚡️
+# FlickAI
 
-<!-- 🚨 JUDGES: WATCH THE DEMO FIRST! 🚨 -->
 <div align="center">
   <a href="LINK_TO_YOUR_YOUTUBE_VIDEO_OR_LOOM">
-    <img src="apps/web/public/images/1mockup.png" alt="Watch FlickAI Demo" />
+    <img src="https://github.com/somewherelostt/FlickAI/blob/main/apps/web/public/images/1mockup.png" alt="Watch FlickAI Demo" />
   </a>
-  
-  <p>
-    <i>(Click the image above to watch the walkthrough)</i>
-  </p>
-
-  <br />
-
   <h1>The Intelligent Desktop Assistant That Sees What You See</h1>
-
   <p>
-    <b>Built in 24 hours for the Cerebras x Cline: Vibe Coder Hackathon</b> <br />
-    Powered by <b>Cerebras GLM 4.7</b> & Built rapidly with <b>Cline</b>
+    <b>Powered by <b>Cerebras GLM-4.7</b> & Built rapidly with <b>Cline</b>
   </p>
-
   <p>
     <a href="https://github.com/somewherelostt/flickai/issues">Report Bug</a> ·
     <a href="https://github.com/somewherelostt/flickai/issues">Request Feature</a>
@@ -27,67 +16,76 @@
 
 ---
 
-## 💡 The "Why" (Our Story)
+## The "Why" (Our Story)
 
 We've all been there: you're debugging a cryptic error, or staring at a blank email draft, and you have to context-switch. You alt-tab to a browser, copy-paste your code/text into ChatGPT, only to lose your flow.
 
 **We built FlickAI because we wanted an assistant that lives *with* us, not in a browser tab.**
 
-We didn't want another chatbot. We wanted a "tap-on-the-shoulder" companion. Something that wakes up instantly, looks at our screen, and says "I see what you're working on, here's the fix."
+We didn't want another chatbot. We wanted a "tap-on-the-shoulder" companion — something that wakes up instantly, looks at our screen, and says "I see what you're working on, here's the fix."
 
-With just two of us and 24 hours, we set out to build exactly that—a native OS-like experience that feels like magic.
+With just two of us and 24 hours, we set out to build exactly that — a native OS-like experience that feels like magic.
 
-## 🤖 The Cerebras & Cline Experience
+## Use Cases
 
-This project wouldn't have been possible in this timeframe without our core tech stack. Here is what we learned:
+<div align="center">
+  <img src="https://github.com/somewherelostt/FlickAI/blob/main/apps/web/public/images/banner1.png" alt="FlickAI Demo - Coding" />
+  <p><strong>Use case: Coding & Debugging</strong><br>Instantly analyze stack traces, suggest fixes, explain errors, or generate code snippets right from your editor/terminal.</p>
+</div>
 
-### ⚡️ Cerebras GLM 4.7: "It feels instant"
+<div align="center">
+  <img src="https://github.com/somewherelostt/FlickAI/blob/main/apps/web/public/images/mockup.png" alt="FlickAI Demo - Note Taking" />
+  <p><strong>Use case: Note Taking & Meetings</strong><br>Summarize messy meeting notes, extract action items, or turn bullet points into structured outlines — all from what's visible on screen.</p>
+</div>
 
-The biggest bottleneck for desktop assistants is usually latency. Waiting 5-10 seconds for a response breaks the magical "assistant" feeling.
+<div align="center">
+  <img src="https://github.com/somewherelostt/FlickAI/blob/main/apps/web/public/images/banner2.png" alt="FlickAI Demo - Messaging/Email" />
+  <p><strong>Use case: Messaging & Email</strong><br>Read the conversation/email thread on screen and draft thoughtful replies in your personal tone, without context switching.</p>
+</div>
 
-- **What worked**: We plugged in Cerebras GLM 4.7 and were blown away. The token generation is so fast that the answer often appears before we finish blinking.
+## The Cerebras & Cline Experience
+
+This project wouldn't have been possible in this timeframe without our core tech stack. Here's what we learned:
+
+### Cerebras GLM-4.7: "It feels instant"
+
+The biggest bottleneck for desktop assistants is usually latency. Waiting 5–10 seconds for a response breaks the magical "assistant" feeling.
+
+- **What worked**: We plugged in Cerebras GLM-4.7 and were blown away. The token generation is so fast that the answer often appears before we finish blinking.
 - **The Trick**: We streamed the response directly to our "Message Bubble" component. Because Cerebras is so fast, the UI feels like it's thinking *with* you, rather than processing *for* you.
 
-### 🚀 Cline: "Vibe Coding"
+### Cline: "Vibe Coding"
 
-We practiced "Vibe Coding"—where we focused on the high-level logic and UX "vibe" while Cline handled the heavy lifting.
+We practiced "Vibe Coding" — focusing on high-level logic and UX "vibe" while Cline handled the heavy lifting.
 
 - **Rapid Prototyping**: We used Cline to scaffold the entire Electron + React + Vite monorepo structure in minutes, not hours.
 - **Refactoring**: When we changed our mind about the design (switching from a sidebar to a floating spotlight search style), Cline refactored the Tailwind classes across multiple files instantly.
-- **Learnings**: We learned that providing Cline with a "Context" screen of our current file structure helped it make smarter decisions about where to place new components.
+- **Learnings**: Providing Cline with a "Context" screen of our current file structure helped it make smarter decisions about where to place new components.
 
----
+## Challenges Faced
 
-## ✨ What It Does
+During the intense 24-hour hackathon, we encountered a few rate-limiting hurdles:
 
-- **⚡️ Instant Wake**: Double-tap `Option` (or your custom bind) to summon it. No clicks required.
-- **👁️ Context Vision**: It captures your active window/screen instantly. No file uploads needed.
-- **🛠️ Smart Actions**:
+1. We initially faced rate limit issues with Cerebras inference. These were later resolved by the Cerebras team, who generously increased the allowed rate limit for hackathon participants to 25M tokens.
+2. We also ran into rate limit issues with Cline. The Cline team quickly addressed this for all hackathon participants and additionally introduced us to their new IDE extension, which proved very helpful during development.
+
+Huge thanks to both the Cerebras and Cline teams for their fast support — it was critical to getting the project finished on time.
+
+## What It Does
+
+- **Instant Wake**: Double-tap `Option` (or your custom bind) to summon it. No clicks required.
+- **Context Vision**: Captures your active window or full screen instantly. No file uploads needed.
+- **Smart Actions**:
   - **Debug**: Segfault? Just invoke FlickAI. It reads the stack trace and suggests a fix.
   - **Draft**: Staring at a blank reply? It reads the email thread and drafts a response in your tone.
-  - **Summarize**: meeting notes on screen? It organizes them into action items.
-- **🎙️ Voice Mode**: Don't want to type? Just speak. We integrated **Deepgram** for near-instant transcription.
+  - **Summarize**: Meeting notes on screen? It organizes them into action items.
+- **Voice Mode**: Don't want to type? Just speak. Integrated **Deepgram** for near-instant transcription.
 
-## 📸 Use Cases
-
-<!-- Upload a GIF or Video of your app in action here! -->
-<div align="center">
-  <img src="https://placehold.co/800x500/1e1e1e/8b5cf6?text=Insert+Application+Demo+GIF+Here" alt="FlickAI Demo" />
-</div>
-
-<div align="center">
-  <img src="https://placehold.co/800x500/1e1e1e/8b5cf6?text=Insert+Application+Demo+GIF+Here" alt="FlickAI Demo" />
-</div>
-
-<div align="center">
-  <img src="https://placehold.co/800x500/1e1e1e/8b5cf6?text=Insert+Application+Demo+GIF+Here" alt="FlickAI Demo" />
-</div>
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 This project uses a modern monorepo architecture managed by **TurboRepo**.
 
-### **Desktop App (`apps/desktop`)**
+### Desktop App (`apps/desktop`)
 
 - **Framework**: [Electron](https://www.electronjs.org/) + [Vite](https://vitejs.dev/)
 - **Frontend**: [React](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
@@ -95,17 +93,17 @@ This project uses a modern monorepo architecture managed by **TurboRepo**.
 - **Vision**: OpenRouter (Llama 3.2 Vision) / Tesseract.js (OCR Fallback)
 - **Voice**: [Deepgram API](https://deepgram.com/) for speech-to-text
 
-### **Web Landing (`apps/web`)**
+### Web Landing (`apps/web`)
 
 - **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
 - **UI Components**: [Shadcn/UI](https://ui.shadcn.com/) + [Framer Motion](https://www.framer.com/motion/)
 
-### **AI & Infrastructure**
+### AI & Infrastructure
 
-- **Inference**: [Cerebras API](https://cerebras.ai/) (GLM 4.7)
+- **Inference**: [Cerebras API](https://cerebras.ai/) (GLM-4.7)
 - **Package Manager**: [PNPM](https://pnpm.io/)
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -148,18 +146,18 @@ You can run the entire suite (Desktop + Web) or individual parts.
 pnpm dev
 
 # Run only Desktop App
-pnpm desktop
+pnpm --filter desktop dev
 
 # Run only Web Landing Page
-pnpm web
+pnpm --filter web dev
 ```
 
-## 📂 Project Structure
+## Project Structure
 
 A high-level overview of our monorepo structure:
 
 ```text
-somewherelostt-flickai/
+somewherelostt/flickai/
 ├── apps/
 │   ├── desktop/                 # Electron Application
 │   │   ├── electron/            # Main process code
@@ -176,10 +174,20 @@ somewherelostt-flickai/
 └── package.json                 # Root dependencies
 ```
 
-## 🔮 What's Next?
+## Hackathon Context
 
-If we had more time, we would:
+- **Challenge**: Build a project in under 24 hours.
+- **Tools Used**:
+  - **Cline**: For rapid systematic coding and refactoring.
+  - **Cerebras**: utilized for its insane token generation speed, making the assistant feel instant.
+  - **Electron**: For cross-platform desktop capabilities.
 
-1. **Local Context Awareness**: Index local files so FlickAI knows your entire codebase, not just what's on screen.
-2. **Action Agents**: Allow FlickAI to actually *click* and *type* the fixes for you (Agentic capabilities).
-3. **Linux/Windows Support**: Currently optimized for macOS, but Electron allows us to port easily.
+## The Team
+
+- **Maaz** - [GitHub](https://github.com/somewherelostt)
+
+---
+
+<div align="center">
+  Made by <b>Maaz</b>
+</div>
