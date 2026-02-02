@@ -3,7 +3,7 @@
 <!-- 🚨 JUDGES: WATCH THE DEMO FIRST! 🚨 -->
 <div align="center">
   <a href="LINK_TO_YOUR_YOUTUBE_VIDEO_OR_LOOM">
-    <img src="https://placehold.co/1200x675/1e1e1e/8b5cf6?text=▶️+WATCH+THE+DEMO+(2+mins)" alt="Watch FlickAI Demo" />
+    <img src="apps/web/public/images/1mockup.png" alt="Watch FlickAI Demo" />
   </a>
   
   <p>
@@ -183,9 +183,3 @@ If we had more time, we would:
 1. **Local Context Awareness**: Index local files so FlickAI knows your entire codebase, not just what's on screen.
 2. **Action Agents**: Allow FlickAI to actually *click* and *type* the fixes for you (Agentic capabilities).
 3. **Linux/Windows Support**: Currently optimized for macOS, but Electron allows us to port easily.
-
-## 👥 Team
-
-Built with ❤️ by [somewherelostt](https://github.com/somewherelostt)
-
----
