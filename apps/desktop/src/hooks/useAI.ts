@@ -41,11 +41,11 @@ export function useAI() {
             const contextType = detectContextType(messages, !!visionContext);
             const systemPrompt = getContextualSystemPrompt(contextType, visionContext);
 
-            console.log('[FlickAI] Calling Cerebras GLM 4.7...');
+            console.log('[ScreenMind] Calling Cerebras GLM 4.7...');
             if (visionContext) {
-                console.log('[FlickAI] ✅ Vision context included:', visionContext.slice(0, 200) + '...');
+                console.log('[ScreenMind] ✅ Vision context included:', visionContext.slice(0, 200) + '...');
             } else {
-                console.warn('[FlickAI] ⚠️ No vision context available');
+                console.warn('[ScreenMind] ⚠️ No vision context available');
             }
 
             const response = await fetch(CEREBRAS_API_URL, {
@@ -53,7 +53,7 @@ export function useAI() {
                 headers: {
                     'Content-Type': 'application/json',
                     'Authorization': `Bearer ${apiKey}`,
-                    'User-Agent': 'FlickAI-Desktop/1.0',
+                    'User-Agent': 'ScreenMind-Desktop/1.0',
                 },
                 body: JSON.stringify({
                     model: 'zai-glm-4.7',
@@ -199,7 +199,7 @@ function getContextualSystemPrompt(
     contextType: 'coding' | 'writing' | 'email' | 'general',
     visionContext?: string
 ): string {
-    const basePrompt = 'You are FlickAI, an intelligent desktop assistant powered by Cerebras GLM 4.7.';
+    const basePrompt = 'You are ScreenMind, an intelligent desktop assistant powered by Cerebras GLM 4.7.';
     
     // CRITICAL: If vision context exists, make it CLEAR that you have the screen content
     const visionSection = visionContext 
@@ -357,7 +357,7 @@ Would you like me to adjust the tone or style?`;
 ${hasScreenshot ? '*Note: Screenshot automatically captured! In production mode, I would analyze the actual content.*' : 'What specifically would you like help with?'}`;
     }
 
-    return `Thanks for your message! I'm FlickAI, your desktop assistant.
+    return `Thanks for your message! I'm ScreenMind, your desktop assistant.
 
 I can help you with:
 - 💻 **Coding** - Debug, refactor, or write code

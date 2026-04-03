@@ -39,7 +39,7 @@ export default function App() {
 
     useEffect(() => {
         const handleWindowShown = (_event: any, capturing: boolean) => {
-             console.log('[FlickAI] Window shown event received. Capturing:', capturing);
+             console.log('[ScreenMind] Window shown event received. Capturing:', capturing);
              inputRef.current?.focus();
              setMessages([]);
              setInput('');
@@ -75,7 +75,7 @@ export default function App() {
     // Listen for auto-captured screenshot when app is invoked
     useEffect(() => {
         const handleScreenshot = async (_event: any, dataUrl: string) => {
-            console.log('[FlickAI] Auto-screenshot received! Analyzing with OpenRouter vision...');
+            console.log('[ScreenMind] Auto-screenshot received! Analyzing with OpenRouter vision...');
             setIsCapturing(false);
             setScreenshot(dataUrl);
             setScreenshotEnabled(true);
@@ -83,7 +83,7 @@ export default function App() {
             
             const visionDescription = await analyzeScreenshot(dataUrl);
             setVisionContext(visionDescription);
-            console.log('[FlickAI] Vision analysis complete!', visionDescription ? 'Context acquired' : 'No context');
+            console.log('[ScreenMind] Vision analysis complete!', visionDescription ? 'Context acquired' : 'No context');
         };
 
         if (window.electronAPI) {
@@ -126,7 +126,7 @@ export default function App() {
         if (!input.trim() && !screenshot) return;
 
         // Debug logging for re-analysis trigger
-        console.log('[FlickAI] Submit state:', {
+        console.log('[ScreenMind] Submit state:', {
             visionEverUsed,
             screenshotEnabled,
             hasVisionContext: !!visionContext,
@@ -137,21 +137,21 @@ export default function App() {
 
         // If vision was ever used, automatically re-analyze before processing
         if (visionEverUsed && !visionContext && !isAnalyzing) {
-            console.log('[FlickAI] Auto-reanalyzing screen before processing message...');
+            console.log('[ScreenMind] Auto-reanalyzing screen before processing message...');
             try {
                 const dataUrl = await window.electronAPI?.captureScreenshot();
-                console.log('[FlickAI] Screenshot captured:', !!dataUrl);
+                console.log('[ScreenMind] Screenshot captured:', !!dataUrl);
                 if (dataUrl) {
                     setScreenshot(dataUrl);
                     const visionDescription = await analyzeScreenshot(dataUrl);
                     setVisionContext(visionDescription);
-                    console.log('[FlickAI] Auto-reanalysis complete!');
+                    console.log('[ScreenMind] Auto-reanalysis complete!');
                 }
             } catch (error) {
-                console.error('[FlickAI] Auto-reanalysis failed:', error);
+                console.error('[ScreenMind] Auto-reanalysis failed:', error);
             }
         } else {
-            console.log('[FlickAI] Skipping auto re-analysis - condition not met');
+            console.log('[ScreenMind] Skipping auto re-analysis - condition not met');
         }
 
         const currentVisionContext = visionContext;
@@ -210,7 +210,7 @@ export default function App() {
 
     const handleReanalyzeScreen = async () => {
         try {
-            console.log('[FlickAI] Re-analyzing screen...');
+            console.log('[ScreenMind] Re-analyzing screen...');
             setIsCapturing(true);
             
             let dataUrl: string | null = null;
@@ -221,29 +221,29 @@ export default function App() {
             } 
             // Method 2: Direct IPC (Demo/Dev Mode)
             else if (window.require) {
-                console.log('[FlickAI] Using direct IPC fallback');
+                console.log('[ScreenMind] Using direct IPC fallback');
                 const { ipcRenderer } = window.require('electron');
                 dataUrl = await ipcRenderer.invoke('capture-screenshot');
             } else {
-                console.error('[FlickAI] No Electron access available');
+                console.error('[ScreenMind] No Electron access available');
                 return;
             }
             
             if (dataUrl) {
-                console.log('[FlickAI] Screenshot captured successfully, length:', dataUrl.length);
+                console.log('[ScreenMind] Screenshot captured successfully, length:', dataUrl.length);
                 setScreenshot(dataUrl);
                 setScreenshotEnabled(true);
                 setVisionEverUsed(true);
                 
-                console.log('[FlickAI] Starting vision analysis...');
+                console.log('[ScreenMind] Starting vision analysis...');
                 const visionDescription = await analyzeScreenshot(dataUrl);
                 setVisionContext(visionDescription);
-                console.log('[FlickAI] Re-analysis complete!');
+                console.log('[ScreenMind] Re-analysis complete!');
             } else {
-                console.warn('[FlickAI] Capture returned null - no screenshot available');
+                console.warn('[ScreenMind] Capture returned null - no screenshot available');
             }
         } catch (error) {
-            console.error('[FlickAI] Re-analysis failed:', error);
+            console.error('[ScreenMind] Re-analysis failed:', error);
         } finally {
             setIsCapturing(false);
         }
@@ -262,7 +262,7 @@ export default function App() {
                         <div className="flex items-center gap-3">
                             {/* Changed pulse to neutral/white */}
                             <div className="w-2 h-2 rounded-full bg-white/40 animate-pulse" />
-                            <span className="text-white/80 font-medium text-sm tracking-wide">FlickAI</span>
+                            <span className="text-white/80 font-medium text-sm tracking-wide">ScreenMind</span>
                         </div>
                         <div className="no-drag flex items-center gap-3">
                             <button

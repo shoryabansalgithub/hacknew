@@ -17,10 +17,10 @@ importers:
 
   apps/desktop:
     dependencies:
-      '@flickai/api-client':
+      '@screenmind/api-client':
         specifier: workspace:*
         version: link:../../packages/api-client
-      '@flickai/ui':
+      '@screenmind/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       electron-store:

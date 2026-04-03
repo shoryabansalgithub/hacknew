@@ -154,7 +154,7 @@ function createTray() {
     tray = new Tray(icon);
 
     const contextMenu = Menu.buildFromTemplate([
-        { label: 'Show FlickAI', click: showWindow },
+        { label: 'Show ScreenMind', click: showWindow },
         { type: 'separator' },
         {
             label: 'Quit', click: () => {
@@ -164,7 +164,7 @@ function createTray() {
         },
     ]);
 
-    tray.setToolTip('FlickAI - Double-tap Option to activate');
+    tray.setToolTip('ScreenMind - Double-tap Option to activate');
     tray.setContextMenu(contextMenu);
 
     tray.on('click', showWindow);
@@ -270,7 +270,7 @@ function setupIPC() {
         let lastError: Error | null = null;
         
         try {
-            // CRITICAL: Hide window before capture to avoid capturing the FlickAI window itself
+            // CRITICAL: Hide window before capture to avoid capturing the ScreenMind window itself
             // This significantly improves capture reliability on Windows 11
             if (mainWindow && wasVisible) {
                 console.log('[Screenshot] Hiding window for clean capture...');
@@ -397,10 +397,10 @@ function setupIPC() {
 }
 
 // Deep link handling
-app.setAsDefaultProtocolClient('flick');
+app.setAsDefaultProtocolClient('screenmind');
 
 app.on('open-url', (_event, url) => {
-    // Handle flick://auth?token=xxx
+    // Handle screenmind://auth?token=xxx
     const urlObj = new URL(url);
     if (urlObj.pathname === '//auth' || urlObj.host === 'auth') {
         const token = urlObj.searchParams.get('token');

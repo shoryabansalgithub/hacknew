@@ -104,10 +104,10 @@ export function CTASection() {
       <div className="relative z-10 flex flex-col justify-start items-center gap-9 w-full max-w-[1400px] mx-auto">
         <div className="flex flex-col justify-start items-center gap-4 text-center">
           <h2 className="text-foreground text-4xl md:text-5xl lg:text-[68px] font-semibold leading-tight md:leading-tight lg:leading-[76px] break-words max-w-[435px]">
-            Get FlickAI!
+            Get ScreenMind!
           </h2>
           <p className="text-muted-foreground text-sm md:text-base font-medium leading-[18.20px] md:leading-relaxed break-words max-w-2xl">
-            Experience a new way of working. FlickAI understands your context to help you solve problems and create faster than ever.
+            Experience a new way of working. ScreenMind understands your context to help you solve problems and create faster than ever.
           </p>
         </div>
         <div className="flex flex-col md:flex-row justify-center items-center gap-4">

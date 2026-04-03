@@ -4,7 +4,7 @@ export default {
     theme: {
         extend: {
             colors: {
-                'flick': {
+                'screenmind': {
                     50: '#f5f3ff',
                     100: '#ede9fe',
                     200: '#ddd6fe',

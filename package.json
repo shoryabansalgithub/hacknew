@@ -1,5 +1,5 @@
 {
-  "name": "flickai",
+  "name": "screenmind",
   "private": true,
   "version": "0.1.0",
   "description": "Lightweight desktop AI assistant",
@@ -7,8 +7,8 @@
     "dev": "turbo run dev",
     "build": "turbo run build",
     "lint": "turbo run lint",
-    "desktop": "pnpm --filter @flickai/desktop dev",
-    "web": "pnpm --filter @flickai/web dev"
+    "desktop": "pnpm --filter @screenmind/desktop dev",
+    "web": "pnpm --filter @screenmind/web dev"
   },
   "devDependencies": {
     "turbo": "^2.0.0",

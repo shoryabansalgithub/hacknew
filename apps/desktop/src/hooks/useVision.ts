@@ -49,8 +49,8 @@ export function useVision() {
                 headers: {
                     'Content-Type': 'application/json',
                     'Authorization': `Bearer ${apiKey}`,
-                   'HTTP-Referer': 'https://flickai.app',
-                    'X-Title': 'FlickAI',
+                   'HTTP-Referer': 'https://screenmind.app',
+                    'X-Title': 'ScreenMind',
                 },
                 signal: controller.signal,
                 body: JSON.stringify({

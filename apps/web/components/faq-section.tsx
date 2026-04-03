@@ -6,34 +6,34 @@ import { ChevronDown } from "lucide-react"
 
 const faqData = [
   {
-    question: "What is FlickAI and how does it work?",
+    question: "What is ScreenMind and how does it work?",
     answer:
-      "FlickAI is a desktop assistant that runs in the background. You can invoke it with a keybind to get instant help with coding, writing emails, grammar checks, or summarizing text—all by understanding the context of what you're working on.",
+      "ScreenMind is a desktop assistant that runs in the background. You can invoke it with a keybind to get instant help with coding, writing emails, grammar checks, or summarizing text—all by understanding the context of what you're working on.",
   },
   {
-    question: "Is FlickAI just for developers?",
+    question: "Is ScreenMind just for developers?",
     answer:
       "No! While it has powerful coding features like bug fixing and real-time previews, it's designed for everyone. Writers can use it for drafting, students for summarizing research, and professionals for meeting notes and communication.",
   },
   {
     question: "Is my data secure?",
     answer:
-      "Yes. FlickAI processes context locally where possible and uses enterprise-grade encryption for any cloud interaction. Your data is used solely to assist you in the moment and is never trained on without your explicit permission.",
+      "Yes. ScreenMind processes context locally where possible and uses enterprise-grade encryption for any cloud interaction. Your data is used solely to assist you in the moment and is never trained on without your explicit permission.",
   },
   {
     question: "What apps does it support?",
     answer:
-      "FlickAI works across your entire operating system. Whether you're in VS Code, Slack, Notion, Zoom, or your browser, it recognizes the application and adapts its assistance to your current context.",
+      "ScreenMind works across your entire operating system. Whether you're in VS Code, Slack, Notion, Zoom, or your browser, it recognizes the application and adapts its assistance to your current context.",
   },
   {
     question: "How do I get started?",
     answer:
-      "Simply download the application for Mac or Windows, install it, and press the activation hotkey (default: Cmd+Space or Ctrl+Space). FlickAI will instantly appear ready to assist you.",
+      "Simply download the application for Mac or Windows, install it, and press the activation hotkey (default: Cmd+Space or Ctrl+Space). ScreenMind will instantly appear ready to assist you.",
   },
   {
     question: "Is there a free version?",
     answer:
-      "Yes, FlickAI offers a generous free tier that includes essential features like basic writing assistance, code reviews, and typo correction. Pro plans are available for power users needing advanced multi-agent capabilities.",
+      "Yes, ScreenMind offers a generous free tier that includes essential features like basic writing assistance, code reviews, and typo correction. Pro plans are available for power users needing advanced multi-agent capabilities.",
   },
 ]
 
@@ -99,7 +99,7 @@ export function FAQSection() {
             Frequently Asked Questions
           </h2>
           <p className="self-stretch text-center text-muted-foreground text-sm font-medium leading-[18.20px] break-words">
-            Everything you need to know about FlickAI and how it can transform your workflow
+            Everything you need to know about ScreenMind and how it can transform your workflow
           </p>
         </div>
       </div>

@@ -3,7 +3,7 @@ import Image from "next/image"
 const testimonials = [
   {
     quote:
-      "FlickAI caught a race condition in my background worker that I missed for days. It understood the context of my entire codebase instantly.",
+      "ScreenMind caught a race condition in my background worker that I missed for days. It understood the context of my entire codebase instantly.",
     name: "Alex Chen",
     company: "Bug Fixing",
     avatar: "/images/avatars/annette-black.png",
@@ -129,7 +129,7 @@ export function TestimonialGridSection() {
           </h2>
           <p className="self-stretch text-center text-muted-foreground text-sm md:text-sm lg:text-base font-medium leading-[18.20px] md:leading-relaxed lg:leading-relaxed">
             {"Hear how people work faster, collaborate seamlessly,"} <br />{" "}
-            {"and build with confidence using FlickAI's powerful AI tools"}
+            {"and build with confidence using ScreenMind's powerful AI tools"}
           </p>
         </div>
       </div>

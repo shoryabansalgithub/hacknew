@@ -73,7 +73,7 @@ const VisualMockup1 = () => (
                className="w-full h-full bg-primary/50"
              />
           </div>
-          <span className="text-xs text-muted-foreground font-mono">Installing FlickAI...</span>
+          <span className="text-xs text-muted-foreground font-mono">Installing ScreenMind...</span>
        </div>
     </div>
   </div>
@@ -152,21 +152,21 @@ export function HowItWorksSection() {
     {
       label: "The Foundation",
       title: "Native Performance",
-      description: "FlickAI isn't just a browser extension. It's a powerhouse native application built for speed, sitting quietly in your system tray until you need it.",
+      description: "ScreenMind isn't just a browser extension. It's a powerhouse native application built for speed, sitting quietly in your system tray until you need it.",
       features: ["Low memory footprint", "System-level integration", "Instant startup"],
       visual: <VisualMockup1 />
     },
     {
       label: "The Trigger",
       title: "Instant Access",
-      description: "Summon your assistant without lifting your hands from the keyboard. A simple global shortcut brings FlickAI to your service immediately.",
+      description: "Summon your assistant without lifting your hands from the keyboard. A simple global shortcut brings ScreenMind to your service immediately.",
       features: ["Customizable hotkeys", "Global availability", "Zero latency focus"],
       visual: <VisualMockup2 />
     },
     {
       label: "The Context",
       title: "Screen Intelligence",
-      description: "FlickAI sees what you see. It intelligently analyzes your active window, capturing context from code editors, browsers, or documents.",
+      description: "ScreenMind sees what you see. It intelligently analyzes your active window, capturing context from code editors, browsers, or documents.",
       features: ["Active window analysis", "Smart OCR & Accessibility integration", "Privacy-first processing"],
       visual: <VisualMockup3 />
     },
@@ -187,7 +187,7 @@ export function HowItWorksSection() {
       <div className="container mx-auto px-4 flex flex-col items-center gap-24 md:gap-32">
         <div className="text-center max-w-3xl space-y-4">
            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-foreground">
-             How FlickAI works
+             How ScreenMind works
            </h2>
            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
              From a keystroke to a solution in milliseconds. Experience the flow designed for power users.

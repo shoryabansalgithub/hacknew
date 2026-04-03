@@ -77,7 +77,7 @@ export function BentoSection() {
               Empower Your Workflow with AI
             </h2>
             <p className="w-full max-w-[600px] text-center text-muted-foreground text-lg md:text-xl font-medium leading-relaxed">
-              Ask your FlickAI for real-time collaboration, and actionable insights to
+              Ask your ScreenMind for real-time collaboration, and actionable insights to
               streamline your operations.
             </p>
           </div>

@@ -1,16 +1,16 @@
-# FlickAI
+# ScreenMind
 
 <div align="center">
   <a href="LINK_TO_YOUR_YOUTUBE_VIDEO_OR_LOOM">
-    <img src="https://github.com/somewherelostt/FlickAI/blob/main/apps/web/public/images/1mockup.png" alt="Watch FlickAI Demo" />
+    <img src="https://github.com/somewherelostt/ScreenMind/blob/main/apps/web/public/images/1mockup.png" alt="Watch ScreenMind Demo" />
   </a>
   <h1>The Intelligent Desktop Assistant That Sees What You See</h1>
   <p>
     <b>Powered by <b>Cerebras GLM-4.7</b> & Built rapidly with <b>Cline</b>
   </p>
   <p>
-    <a href="https://github.com/somewherelostt/flickai/issues">Report Bug</a> ·
-    <a href="https://github.com/somewherelostt/flickai/issues">Request Feature</a>
+    <a href="https://github.com/somewherelostt/screenmind/issues">Report Bug</a> ·
+    <a href="https://github.com/somewherelostt/screenmind/issues">Request Feature</a>
   </p>
 </div>
 
@@ -20,7 +20,7 @@
 
 We've all been there: you're debugging a cryptic error, or staring at a blank email draft, and you have to context-switch. You alt-tab to a browser, copy-paste your code/text into ChatGPT, only to lose your flow.
 
-**We built FlickAI because we wanted an assistant that lives *with* us, not in a browser tab.**
+**We built ScreenMind because we wanted an assistant that lives *with* us, not in a browser tab.**
 
 We didn't want another chatbot. We wanted a "tap-on-the-shoulder" companion — something that wakes up instantly, looks at our screen, and says "I see what you're working on, here's the fix."
 
@@ -29,17 +29,17 @@ With just two of us and 24 hours, we set out to build exactly that — a native 
 ## Use Cases
 
 <div align="center">
-  <img src="https://github.com/somewherelostt/FlickAI/blob/main/apps/web/public/images/banner1.png" alt="FlickAI Demo - Coding" />
+  <img src="https://github.com/somewherelostt/ScreenMind/blob/main/apps/web/public/images/banner1.png" alt="ScreenMind Demo - Coding" />
   <p><strong>Use case: Coding & Debugging</strong><br>Instantly analyze stack traces, suggest fixes, explain errors, or generate code snippets right from your editor/terminal.</p>
 </div>
 
 <div align="center">
-  <img src="https://github.com/somewherelostt/FlickAI/blob/main/apps/web/public/images/mockup.png" alt="FlickAI Demo - Note Taking" />
+  <img src="https://github.com/somewherelostt/ScreenMind/blob/main/apps/web/public/images/mockup.png" alt="ScreenMind Demo - Note Taking" />
   <p><strong>Use case: Note Taking & Meetings</strong><br>Summarize messy meeting notes, extract action items, or turn bullet points into structured outlines — all from what's visible on screen.</p>
 </div>
 
 <div align="center">
-  <img src="https://github.com/somewherelostt/FlickAI/blob/main/apps/web/public/images/banner2.png" alt="FlickAI Demo - Messaging/Email" />
+  <img src="https://github.com/somewherelostt/ScreenMind/blob/main/apps/web/public/images/banner2.png" alt="ScreenMind Demo - Messaging/Email" />
   <p><strong>Use case: Messaging & Email</strong><br>Read the conversation/email thread on screen and draft thoughtful replies in your personal tone, without context switching.</p>
 </div>
 
@@ -76,7 +76,7 @@ Huge thanks to both the Cerebras and Cline teams for their fast support — it w
 - **Instant Wake**: Double-tap `Option` (or your custom bind) to summon it. No clicks required.
 - **Context Vision**: Captures your active window or full screen instantly. No file uploads needed.
 - **Smart Actions**:
-  - **Debug**: Segfault? Just invoke FlickAI. It reads the stack trace and suggests a fix.
+  - **Debug**: Segfault? Just invoke ScreenMind. It reads the stack trace and suggests a fix.
   - **Draft**: Staring at a blank reply? It reads the email thread and drafts a response in your tone.
   - **Summarize**: Meeting notes on screen? It organizes them into action items.
 - **Voice Mode**: Don't want to type? Just speak. Integrated **Deepgram** for near-instant transcription.
@@ -115,8 +115,8 @@ This project uses a modern monorepo architecture managed by **TurboRepo**.
 1. **Clone the repo**
 
    ```bash
-   git clone https://github.com/somewherelostt/flickai.git
-   cd flickai
+   git clone https://github.com/somewherelostt/screenmind.git
+   cd screenmind
    ```
 
 2. **Install dependencies**
@@ -157,7 +157,7 @@ pnpm --filter web dev
 A high-level overview of our monorepo structure:
 
 ```text
-somewherelostt/flickai/
+somewherelostt/screenmind/
 ├── apps/
 │   ├── desktop/                 # Electron Application
 │   │   ├── electron/            # Main process code

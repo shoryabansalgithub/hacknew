@@ -282,7 +282,7 @@ export default function SettingsModal({ isOpen, onClose }: SettingsModalProps) {
                             Global Keybinding
                         </label>
                         <p className="text-[13px] text-white/40 leading-relaxed font-light">
-                            Set a keyboard shortcut to trigger FlickAI from anywhere in your OS.
+                            Set a keyboard shortcut to trigger ScreenMind from anywhere in your OS.
                         </p>
                     </div>
 

@@ -9,7 +9,7 @@ export function LargeTestimonial() {
             <div className="flex-1 px-4 py-8 md:px-12 lg:px-20 md:py-8 lg:py-10 overflow-hidden rounded-lg flex flex-col justify-center items-center gap-6 md:gap-8 lg:gap-11">
               <div className="w-full max-w-[1024px] text-center text-foreground leading-7 md:leading-10 lg:leading-[64px] font-medium text-lg md:text-3xl lg:text-5xl">
                 {
-                  "\"FlickAI's context-aware intelligence transformed our entire workflow. It makes working on anything vividly efficient.\""
+                  "\"ScreenMind's context-aware intelligence transformed our entire workflow. It makes working on anything vividly efficient.\""
                 }
               </div>
               <div className="flex justify-start items-center gap-5">
@@ -18,7 +18,7 @@ export function LargeTestimonial() {
                 </div>
                 <div className="flex flex-col justify-start items-start">
                   <div className="text-foreground text-base font-medium leading-6">Team Kaizen</div>
-                  <div className="text-muted-foreground text-sm font-normal leading-6">FlickAI</div>
+                  <div className="text-muted-foreground text-sm font-normal leading-6">ScreenMind</div>
                 </div>
               </div>
             </div>
